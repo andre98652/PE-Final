@@ -1,0 +1,189 @@
+Resolving dependencies...
+Downloading packages...
+  material_color_utilities 0.13.0 (0.13.1 available)
+  meta 1.18.3 (1.19.0 available)
+  shared_preferences_foundation 2.5.7 (2.6.2 available)
+  test_api 0.7.12 (0.7.15 available)
+  vector_math 2.4.0 (2.4.4 available)
+Got dependencies!
+5 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Running Gradle task 'assembleDebug'...                             10,0s
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...          764ms
+I/Gralloc4( 2637): mapper 4.x is not supported
+I/genda_academica( 2637): Compiler allocated 5174KB to compile void android.view.ViewRootImpl.performTraversals()
+I/Choreographer( 2637): Skipped 31 frames!  The application may be doing too much work on its main thread.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+VMServiceFlutterDriver: Connecting to Flutter application at http://127.0.0.1:54724/9b9grT_oGB0=/
+VMServiceFlutterDriver: Isolate found with number: 5337442546498471
+VMServiceFlutterDriver: Isolate 5337442546498471 is runnable.
+VMServiceFlutterDriver: Isolate is paused at start.
+VMServiceFlutterDriver: Attempting to resume isolate
+I/flutter ( 2637): 00:00 +0: Flujo real Android y persistencia local
+VMServiceFlutterDriver: Connected to Flutter application.
+D/ProfileInstaller( 2637): Installing profile for pe.edu.agenda.agenda_academica
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+W/WindowOnBackDispatcher( 2637): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 2637): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+D/EGL_emulation( 2637): app_time_stats: avg=140.89ms min=23.50ms max=621.89ms count=12
+D/EGL_emulation( 2637): app_time_stats: avg=1394.89ms min=202.07ms max=2168.70ms count=3
+I/ImeTracker( 2637): pe.edu.agenda.agenda_academica:78a06253: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+VMServiceFlutterDriver: request_data message is taking a long time to complete...
+D/InputMethodManager( 2637): showSoftInput() view=io.flutter.embedding.android.FlutterView{888d3e1 VFE...... .F....ID 0,0-1080,2400 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/ImeTracker( 2637): pe.edu.agenda.agenda_academica:12fab0d0: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InputMethodManager( 2637): showSoftInput() view=io.flutter.embedding.android.FlutterView{888d3e1 VFE...... .F....ID 0,0-1080,2400 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/ImeTracker( 2637): pe.edu.agenda.agenda_academica:2ce87edc: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InputMethodManager( 2637): showSoftInput() view=io.flutter.embedding.android.FlutterView{888d3e1 VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/ImeTracker( 2637): pe.edu.agenda.agenda_academica:346f43e7: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InputMethodManager( 2637): showSoftInput() view=io.flutter.embedding.android.FlutterView{888d3e1 VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+W/RemoteInputConnectionImpl( 2637): getSelectedText on inactive InputConnection
+W/RemoteInputConnectionImpl( 2637): requestCursorUpdates on inactive InputConnection
+W/RemoteInputConnectionImpl( 2637): getTextBeforeCursor on inactive InputConnection
+I/ImeTracker( 2637): pe.edu.agenda.agenda_academica:540cf92d: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+W/RemoteInputConnectionImpl( 2637): getTextBeforeCursor on inactive InputConnection
+D/InsetsController( 2637): show(ime(), fromIme=true)
+W/RemoteInputConnectionImpl( 2637): getTextBeforeCursor on inactive InputConnection
+W/InteractionJankMonitor( 2637): Initializing without READ_DEVICE_CONFIG permission. enabled=true, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=pe.edu.agenda.agenda_academica
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+W/RemoteInputConnectionImpl( 2637): getTextBeforeCursor on inactive InputConnection
+D/EGL_emulation( 2637): app_time_stats: avg=225.98ms min=131.61ms max=416.56ms count=5
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/EGL_emulation( 2637): app_time_stats: avg=339.34ms min=61.31ms max=670.83ms count=3
+D/InsetsController( 2637): show(ime(), fromIme=true)
+I/ImeTracker( 2637): pe.edu.agenda.agenda_academica:12fab0d0: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+I/genda_academica( 2637): NativeAlloc concurrent mark compact GC freed 2644KB AllocSpace bytes, 18(1676KB) LOS objects, 49% free, 3015KB/6029KB, paused 1.741ms,15.995ms total 99.612ms
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+I/ImeTracker( 2637): pe.edu.agenda.agenda_academica:78a06253: onShown
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+W/RemoteInputConnectionImpl( 2637): getSelectedText on inactive InputConnection
+W/RemoteInputConnectionImpl( 2637): requestCursorUpdates on inactive InputConnection
+W/RemoteInputConnectionImpl( 2637): getTextBeforeCursor on inactive InputConnection
+W/RemoteInputConnectionImpl( 2637): getTextBeforeCursor on inactive InputConnection
+W/RemoteInputConnectionImpl( 2637): getTextBeforeCursor on inactive InputConnection
+D/InsetsController( 2637): show(ime(), fromIme=true)
+I/ImeTracker( 2637): pe.edu.agenda.agenda_academica:2ce87edc: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+W/RemoteInputConnectionImpl( 2637): getTextBeforeCursor on inactive InputConnection
+D/InsetsController( 2637): show(ime(), fromIme=true)
+I/ImeTracker( 2637): pe.edu.agenda.agenda_academica:346f43e7: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+D/InsetsController( 2637): hide(ime(), fromIme=true)
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 80, 20843, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 66, 20953, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 80, 20982, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed App frame:UNKNOWN: 88, 21042, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 88, 21042, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 80, 21064, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 80, 21078, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed App frame:UNKNOWN: 88, 21094, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 88, 21094, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 80, 21102, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 80, 21116, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 80, 21125, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed App frame:UNKNOWN: 88, 21147, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 88, 21147, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@pe.edu.agenda.agenda_academica>
+V/PerfettoTrigger( 2637): Triggering /system/bin/trigger_perfetto com.android.telemetry.interaction-jank-monitor-80
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+I/ImeTracker( 2637): pe.edu.agenda.agenda_academica:dd2f6212: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+I/ImeTracker( 2637): pe.edu.agenda.agenda_academica:540cf92d: onHidden
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/EGL_emulation( 2637): app_time_stats: avg=154.90ms min=36.29ms max=220.16ms count=7
+I/ImeTracker( 2637): pe.edu.agenda.agenda_academica:668d55bf: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InputMethodManager( 2637): showSoftInput() view=io.flutter.embedding.android.FlutterView{888d3e1 VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+D/InputConnectionAdaptor( 2637): The input method toggled cursor monitoring on
+D/InsetsController( 2637): show(ime(), fromIme=true)
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/EGL_emulation( 2637): app_time_stats: avg=50.78ms min=7.58ms max=488.22ms count=23
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 80, 21264, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 80, 21286, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 80, 21322, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 80, 21344, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 80, 21433, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 80, 21448, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 80, 21470, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 80, 21485, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 80, 21507, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 80, 21536, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed App frame:UNKNOWN: 72, 21551, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@pe.edu.agenda.agenda_academica>
+V/PerfettoTrigger( 2637): Triggering /system/bin/trigger_perfetto com.android.telemetry.interaction-jank-monitor-81
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+I/ImeTracker( 2637): pe.edu.agenda.agenda_academica:668d55bf: onShown
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+I/ImeTracker( 2637): pe.edu.agenda.agenda_academica:cea13767: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/EGL_emulation( 2637): app_time_stats: avg=222.89ms min=37.34ms max=580.62ms count=6
+D/InsetsController( 2637): hide(ime(), fromIme=true)
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/EGL_emulation( 2637): app_time_stats: avg=75.23ms min=7.68ms max=866.34ms count=15
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 80, 21755, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 80, 21798, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 80, 21827, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 80, 21856, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 80, 21871, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 80, 21907, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 66, 21936, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 66, 21980, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 80, 22039, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 66, 22076, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed App frame:UNKNOWN: 88, 22106, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 88, 22106, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@pe.edu.agenda.agenda_academica>
+W/FrameTracker( 2637): Missed SF frame:UNKNOWN: 80, 22128, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@pe.edu.agenda.agenda_academica>
+V/PerfettoTrigger( 2637): Not triggering com.android.telemetry.interaction-jank-monitor-80 - not enough time since last trigger
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+I/ImeTracker( 2637): pe.edu.agenda.agenda_academica:c96173e7: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+I/ImeTracker( 2637): pe.edu.agenda.agenda_academica:cea13767: onHidden
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/FlutterJNI( 2637): Sending viewport metrics to the engine.
+D/EGL_emulation( 2637): app_time_stats: avg=123.40ms min=82.12ms max=181.88ms count=9
+D/EGL_emulation( 2637): app_time_stats: avg=78.99ms min=8.06ms max=558.90ms count=14
+W/WindowOnBackDispatcher( 2637): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 2637): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+D/EGL_emulation( 2637): app_time_stats: avg=127.92ms min=23.90ms max=373.48ms count=8
+D/EGL_emulation( 2637): app_time_stats: avg=1442.30ms min=1442.30ms max=1442.30ms count=1
+I/flutter ( 2637): 00:11 +1: (tearDownAll)
+I/flutter ( 2637): 00:11 +2: All tests passed!
+All tests passed.

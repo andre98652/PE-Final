@@ -1,0 +1,54 @@
+{
+  "fecha": "2026-12-02T15:54:06.827Z",
+  "plataforma": "Chrome, Flutter Web release",
+  "resultados": [
+    {
+      "caso": "Registro inválido",
+      "esperado": "Mostrar errores de título, curso y fecha; mantener el formulario abierto.",
+      "obtenido": "Se mostraron los tres errores y el formulario permaneció abierto.",
+      "evidencia": "web-invalido.png",
+      "estado": "APROBADO"
+    },
+    {
+      "caso": "Registro válido",
+      "esperado": "Guardar y mostrar la actividad con su detalle.",
+      "obtenido": "Actividad visible en listado y detalle.",
+      "evidencia": "web-registro.png",
+      "estado": "APROBADO"
+    },
+    {
+      "caso": "Recuperación web",
+      "esperado": "Recuperar la actividad después de recargar la página.",
+      "obtenido": "Actividad recuperada desde almacenamiento del navegador.",
+      "evidencia": "web-recuperacion.png",
+      "estado": "APROBADO"
+    },
+    {
+      "caso": "Cambio de estado",
+      "esperado": "Completar la actividad y actualizar indicadores.",
+      "obtenido": "Estado completado y contador de pendientes reducido a cero.",
+      "evidencia": "web-completada.png",
+      "estado": "APROBADO"
+    },
+    {
+      "caso": "Edición y búsqueda",
+      "esperado": "Actualizar el título y filtrar el listado.",
+      "obtenido": "Título actualizado, búsqueda sin coincidencias y restauración del listado correctas.",
+      "estado": "APROBADO"
+    },
+    {
+      "caso": "Adaptación estrecha",
+      "esperado": "Abrir el detalle en una pantalla separada.",
+      "obtenido": "Detalle presentado en una pantalla independiente a 390 px.",
+      "evidencia": "web-movil-detalle.png",
+      "estado": "APROBADO"
+    },
+    {
+      "caso": "Eliminación con confirmación",
+      "esperado": "Cancelar conserva el registro; confirmar lo elimina.",
+      "obtenido": "Ambos caminos verificados y agenda vacía al finalizar.",
+      "estado": "APROBADO"
+    }
+  ],
+  "errores": []
+}
